@@ -40,3 +40,7 @@ Coloca as linhas que têm os mesmos valores em grupos.
 <!-- HAVING -->
 # HAVING:
 É utilizada para filtrar resultados agrupados pelo GROUP BY, normalmente com funções como COUNT(), SUM(), AVG(), MAX() e MIN().
+
+<!-- INNER JOIN -->
+# INNER JOIN:
+Retorna valores de duas tabelas.
