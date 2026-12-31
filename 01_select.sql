@@ -1,0 +1,2 @@
+SELECT * FROM clientes;
+-- SELECT:  CONSULTA (* = toda a tabela) DADOS ARMAZENADOS EM UMA TABELA
